@@ -8,7 +8,7 @@ r = "".join(random.choice(c) for _ in range(length))
 
 print('hash guess game start')
 print('max 64 character \n lowercase English letters')
-print(f'hash :｛r｝')
+print(f'hash :{r}')
 while True:
     try:
         
