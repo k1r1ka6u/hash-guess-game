@@ -3,7 +3,7 @@ import string
 
 c = string.ascii_lowercase
 
-length = 1, 64
+length = random.randint(1, 64)
 r = "".join(random.choice(c) for _ in range(length))
 
 print('hash guess game start')
