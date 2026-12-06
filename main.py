@@ -13,12 +13,9 @@ d = r
 
 e = hashlib.md5(d.encode("utf-8")).hexdigest()
 
-print(e)
-
-
 print('hash guess game start')
 print('max 64 character \n lowercase English letters')
-print(f'hash :{r}')
+print(f'hash :{e}')
 while True:
     try:
         
