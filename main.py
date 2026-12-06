@@ -11,7 +11,7 @@ import hashlib
 
 d = r
 
-e =　hashlib.md5(d.encode("utf-8")).hexdigest()
+e = hashlib.md5(d.encode("utf-8")).hexdigest()
 
 print(e)
 
