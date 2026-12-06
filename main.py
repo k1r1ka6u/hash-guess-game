@@ -2,20 +2,20 @@ import hashlib
 import random
 import string
 
-c = string.ascii_lowercase
+a = string.ascii_lowercase
 
 l = random.randint(1, 64)
 r = "".join(random.choice(c) for _ in range(l))
 import hashlib
 
 
-d = r
+s = r
 
-e = hashlib.md5(d.encode("utf-8")).hexdigest()
+d = hashlib.md5(s.encode("utf-8")).hexdigest()
 
 print('hash guess game start')
 print('max 64 character \n lowercase English letters')
-print(f'hash :{e}')
+print(f'hash :{d}')
 while True:
     try:
         
