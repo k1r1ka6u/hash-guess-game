@@ -5,7 +5,7 @@ import string
 a = string.ascii_lowercase
 
 l = random.randint(1, 64)
-r = "".join(random.choice(c) for _ in range(l))
+r = "".join(random.choice(a) for _ in range(l))
 import hashlib
 
 
